@@ -1,0 +1,13 @@
+Libvisual is currently developed by the following people:
+
+{|
+! align="left" | Person !! align="left" | Roles
+|-
+| [[Dennis Smit]] || Project leader.
+|-
+| [[Andrew Godwin]] || Webmaster.
+|-
+| [[Chong Kai Xiong]] || Comp Sci / Math enthusiast, VisFourier hacker, C++ bindings.
+|-
+| [[Sepp Wijnands]] || VisBMP, [[VisScript]].
+|}
