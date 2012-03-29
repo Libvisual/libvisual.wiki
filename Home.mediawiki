@@ -1,0 +1,18 @@
+==General==
+* [[General information]]
+* [[Current team]]
+* [[Contact]]
+
+==Users==
+* [[End users]]
+* [[Applications]]
+* [[Plugins]]
+
+==Development==
+* [[Future development]]
+* [[Release plan]]
+* [[Developers]]
+* [[Contributing]]
+* [[Language Bindings]]
+* [[Issues]]
+* [[Documentation]]
