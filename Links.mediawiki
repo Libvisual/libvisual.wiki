@@ -1,0 +1,2 @@
+= Misc =
+* [http://www.dspguide.com/pdfbook.htm The Scientist and Engineer's Guide to Digital Signal Processing] by Steven W. Smith, Ph.D.
