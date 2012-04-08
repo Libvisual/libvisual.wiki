@@ -3,11 +3,18 @@ Libvisual is currently developed by the following people:
 {|
 ! align="left" | Person !! align="left" | Roles
 |-
-| [[Dennis Smit]] || Project leader.
+| [[Chong Kai Xiong]] || Maintainer
 |-
-| [[Andrew Godwin]] || Webmaster.
+| [[Scott Sibley]] || Android app (FroyVisuals)
 |-
-| [[Chong Kai Xiong]] || Comp Sci / Math enthusiast, VisFourier hacker, C++ bindings.
+| [[rigid]] || lv-tool
+|}
+
+Major contributors in the past:
+{|
+! align="left" | Person !! align="left" | Roles
+|-
+| [[Dennis Smit]] || Project founder and former dev head.
 |-
 | [[Sepp Wijnands]] || VisBMP, [[VisScript]].
 |}
