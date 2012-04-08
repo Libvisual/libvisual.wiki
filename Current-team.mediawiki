@@ -1,7 +1,7 @@
 Libvisual is currently developed by the following people:
 
 {|
-! align="left" | Person !! align="left" | Roles
+! align="left" | Person !! align="left" | Work
 |-
 | [[Chong Kai Xiong]] || Maintainer
 |-
@@ -12,9 +12,9 @@ Libvisual is currently developed by the following people:
 
 Major contributors in the past:
 {|
-! align="left" | Person !! align="left" | Roles
+! align="left" | Person !! align="left" | Work
 |-
-| [[Dennis Smit]] || Project founder and former dev head
+| [[Dennis Smit]] || Project creator and former maintainer
 |-
 | [[Sepp Wijnands]] || VisBMP, [[VisScript]].
 |}
