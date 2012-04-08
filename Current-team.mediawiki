@@ -14,7 +14,7 @@ Major contributors in the past:
 {|
 ! align="left" | Person !! align="left" | Roles
 |-
-| [[Dennis Smit]] || Project founder and former dev head.
+| [[Dennis Smit]] || Project founder and former dev head
 |-
 | [[Sepp Wijnands]] || VisBMP, [[VisScript]].
 |}
