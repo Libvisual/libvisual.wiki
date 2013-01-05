@@ -9,10 +9,8 @@
 * [[Plugins]]
 
 ==Development==
-* [[Future development]]
-* [[Release plan]]
-* [[Developers]]
+* [[Roadmap]]
+* [[Hacking Guide]]
 * [[Contributing]]
-* [[Language Bindings]]
 * [[Issues]]
 * [[Documentation]]
