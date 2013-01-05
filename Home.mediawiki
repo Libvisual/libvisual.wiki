@@ -1,26 +1,27 @@
 =Current News=
 
 5 Jan 2013
+- Posted by Chong Kai Xiong (descender)
 
 Libvisual (LV) development is ongoing in the cxx branch. Although the new API is in a state of flux, it is much more stable than master. Use it instead of master. We've also recently added the new commandline tool lv-tool to run visualisations. Run lv-tool --help for help on how to run it.
 
-As always, we're constantly in need of user contributions. Regardless of your interest in LV, let us know if you're using LV. We all need love and attention sometimes :) We can be reached directly on #libvisual on FreeNode (irc.freenode.net) and on our issue tracker (click Issues in menu bar above).
+As always, we're constantly in need of user contributions. Regardless of your interest in LV, let us know if you're using LV. We all need love and attention sometimes :) We can be reached directly at #libvisual on FreeNode (irc.freenode.net) and on our issue tracker (click Issues in menu bar above).
 
-If you're a coder, please take a moment to read our [[Hacking Guide]]. If you're looking to use LV in your application, don't be afraid of the API changes and use cxx. We'll give as much support as we can to keep your code working.
+If you're a coder, please take a moment to read our [[Hacking Guide]]. If you're looking to use LV in your application, don't be afraid of the API changes and use cxx. We aim to provide as much support as we can to keep your code working.
 
 Last by not least, we have a new website design [[here|http://libvisual.org/libvisual]]! Let us know what you think of the look.
 
-==General==
+=General==
 * [[General information]]
 * [[Current team]]
 * [[Contact]]
 
-==Users==
+=Users=
 * [[End users]]
 * [[Applications]]
 * [[Plugins]]
 
-==Development==
+=Development=
 * [[Roadmap]]
 * [[Hacking Guide]]
 * [[Contributing]]
