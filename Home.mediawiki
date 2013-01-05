@@ -8,6 +8,8 @@ As always, we're constantly in need of user contributions. Regardless of your in
 
 If you're a coder, please take a moment to read our [[Hacking Guide]]. If you're looking to use LV in your application, don't be afraid of the API changes and use cxx. We'll give as much support as we can to keep your code working.
 
+Last by not least, we have a new website design [[here|http://libvisual.org/libvisual]]! Let us know what you think of the look.
+
 ==General==
 * [[General information]]
 * [[Current team]]
