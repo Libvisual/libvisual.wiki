@@ -2,7 +2,7 @@ Libvisual is meant as a framework that delivers audio visualisation (read: eye c
 
 However libvisual provides a lot more than just that middle layer, included is our own fourier engine that supports any dft size, a super highly optimized math framework for vectorized operations, an advanced video framework, gl intergration, morphing between plugins, an universal plugin framework and a lot more.
 
-##History##
+==History==
 
 The Libvisual project began sometime in March 2004 and developed over time by a team of talented hackers. The framework core was designed and largely written by then project founder and leader [[Dennis Smit]], with valuable [[Contributing|contributions]] from by [[Chong Kai Xiong]], [[Duilio J. Protti]], [[Vitaly V. Bursov]], [[Jaak Rendmets]], [[Jean-Christophe Hoelt]], [[Sepp Wijnands]] and others too numerous to list. Much of the included [[plugins]] in libvisual-plugins are visualisation code ported over from other applications.
 
