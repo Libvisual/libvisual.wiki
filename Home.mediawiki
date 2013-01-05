@@ -1,8 +1,8 @@
-==Current News==
+=Current News=
 
-Libvisual (LV) development is ongoing in the cxx branch. Although the new API is in a state of flux, it is much more stable than master. We've also recently added the new commandline tool _lv-tool_ to run visualisations. Run lv-tool --help for help on how to run it.
+Libvisual (LV) development is ongoing in the cxx branch. Although the new API is in a state of flux, it is much more stable than master. We've also recently added the new commandline tool lv-tool to run visualisations. Run lv-tool --help for help on how to run it.
 
-As always, we're constantly in need of user contributions. Regardless of your interest in LV, let us know if you're using LV. We all need love sometimes :) We can be reached directly on #libvisual on FreeNode (irc.freenode.net) and on our issue tracker.
+As always, we're constantly in need of user contributions. Regardless of your interest in LV, let us know if you're using LV. We all need love and attention sometimes :) We can be reached directly on #libvisual on FreeNode (irc.freenode.net) and on our issue tracker (click Issues in menu bar above).
 
 ==General==
 * [[General information]]
