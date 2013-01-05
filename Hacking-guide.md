@@ -12,7 +12,7 @@ LV is hosted on GitHub at libvisual.github.com.
 
 To obtain the latest development snapshot:
 
-    git clone https://github.com/Libvisual/libvisual.## git
+    git clone https://github.com/Libvisual/libvisual.git
 
 
 ## Building LV
@@ -100,9 +100,7 @@ After compilation is finished, install the built library with:
 
 * All development currently happens in cxx, so please base your development there. cxx will become the new master once the new C++ API is complete and 0.5 is released. Workflow: flying fish.
 
-* In the future, once cxx becomes master, we will create a separate devel branch and work there. Then on, HEAD will be the latest stable.  New features must be written in separate branches, branched off devel. Once a feature branch is proven relatively stable, we will integrate it into devel. Once devel proves stable and ready for release, we will merge it into master. For more information on this workflow, see:
-
-    http://nvie.com/posts/a-successful-git-branching-model
+* In the future, once cxx becomes master, we will create a separate devel branch and work there. Then on, HEAD will be the latest stable.  New features must be written in separate branches, branched off devel. Once a feature branch is proven relatively stable, we will integrate it into devel. Once devel proves stable and ready for release, we will merge it into master. For more information on this workflow, see this [page](http://nvie.com/posts/a-successful-git-branching-model).
 
 * Good Git guide: Pro Git (http://git-scm.com/book)
 
