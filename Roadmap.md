@@ -1,6 +1,35 @@
-Note: Copied and pasted from the old roadmap drawn up by synap.
+##Current (0.5.0)
+* Ongoing: Streamline API and implementation for (conceptual) simplicity and robustness
+* Nearly complete: New parameter system for adjusting plugin options during runtime
+* Nearly complete: New commandline tool (lv-tool) to query, run and test visualizations
+* TODO: Revamp plugin interface to more naturally supporting OOP
+* TODO: Improve event handling for plugins
+* TODO: Re-implement LV::Bin (VisBin) as LV::Sequence (VisSequence)
+* TODO: Complete basic examples of using LV (both C and C++)
+* Ongoing: New website
 
-##0.5.0
+##Future
+* Beat detection system
+* Multi-channel (> 2 channel) audio input
+* Comprehensive profiling system
+* More test waveforms for input_debug
+* Fully DAG pipelines
+* Unify actors and morphs
+* Scripting capabilities using Lua or JavaScript
+* Allow mixing of OpenGL and software-rendered visualisations
+* Multi-core CPU+GPU rendering
+* Optimisation with better use of vectorised CPU instructions, and better cache friendliness
+* GUI for lv-tool
+* GUI for visually graphing and configuring pipelines
+* Port more plugins (ProjectM, Milkdrop, AVS, etc.)
+* Android app
+* Libvisual plugins for all major media frameworks
+
+##Old Roadmap
+
+_Copied and pasted for reference from the old roadmap drawn up by synap_
+
+###0.5.0
 
     System              Summary         Detail  Author
 
@@ -13,7 +42,7 @@ Note: Copied and pasted from the old roadmap drawn up by synap.
     VisParam 	implement 	Callbacks for parameter checking 	starlon
     plugins/actor/lv_analyzer 	implement 	Implement parameters (bars/scale/color...) 	rigid
 
-##0.6.0
+###0.6.0
 
 The goal of the 0.6.0 release is to give application developers a easier to support framework. Part of the strategy is to make displaying plugins easy and also give application developers a good API to access plugin configuration.
 
@@ -39,13 +68,13 @@ Features / TODO
     libvisual-widgets 	implement / refactor 	gtk1 VisUI driver.
     libvisual-widgets 	implement / refactor 	gtk2 VisUI driver. 
 
-##0.8.0
+###0.8.0
 
     All 	Review 	Do a big overall code review 	Everyone
     All 	Review 	Do a big overall API review 	Everyone
     VisScript 	New module 	New module for super fast evaluation of mathematical expressions 	 Sepp Wijnands and Dennis Smit
     VisMem 	Buffer pools and Object pools to improve the memory model 	Dennis Smit
-    All 	Optimalization 	Find more hot spots for SIMD optimalization, do this as generic as possible 	   Dennis Smit
+    All 	Optimalization 	Find more hot spots for SIMD optimization, do this as generic as possible 	   Dennis Smit
     VisFourier 	Enhancements 	SIMD optimalization 	Dennis Smit
     VisFourier 	Enhancements 	2D FFT 	Chong Kai Xiong
     All 	Refactoring 	Make a generic macro system that can compile our assembly both with gcc and intel syntax style inline assembly compilers. Also we've observed many blocks of instructions that are everywhere the same, we could create a small meta language of macros to make this nicer 
