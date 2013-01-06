@@ -4,7 +4,7 @@
 
 Website: http://libvisual.org
 
-IRC channel: #libvisual on FreeNode (irc.freenode.net)
+IRC channel: [#libvisual on FreeNode](irc://irc.freenode.net/#libvisual) [(Webchat)](http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13)
 
 ## Downloading LV
 
