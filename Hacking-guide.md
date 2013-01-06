@@ -3,7 +3,6 @@
 ## General information
 
 Website: http://libvisual.org
-
 IRC channel: [#libvisual on FreeNode](irc://irc.freenode.net/#libvisual) [(Webchat)](http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13)
 
 ## Downloading LV
@@ -106,7 +105,7 @@ After compilation is finished, install the built library with:
 
 ### Communication (FIXME: Format and edit this)
 
-* IRC! #libvisual on FreeNode (irc.freenode.net)
+* IRC! [#libvisual on FreeNode](irc://irc.freenode.net/#libvisual) [(Webchat)](http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13)
 
 * Come and park in the channel, we're a fun bunch!
 
@@ -114,7 +113,7 @@ After compilation is finished, install the built library with:
 
 ### Bug Reporting (FIXME: Format and edit this)
 
-* Use IRC for quick communication. We are at #libvisual on FreeNode (irc.freenode.net).
+* Use IRC for quick communication. We are at [#libvisual on FreeNode](irc://irc.freenode.net/#libvisual) [(Webchat)](http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13).
 
 * Track bugs in the GitHub [issue queue](https://github.com/Libvisual/libvisual/issues).
 
