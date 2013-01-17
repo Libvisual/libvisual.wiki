@@ -97,9 +97,7 @@ After compilation is finished, install the built library with:
 
 * We obviously use git. The GitHub repository is the master repository.
 
-* All development currently happens in cxx, so please base your development there. cxx will become the new master once the new C++ API is complete and 0.5 is released. Workflow: flying fish.
-
-* In the future, once cxx becomes master, we will create a separate devel branch and work there. Then on, HEAD will be the latest stable.  New features must be written in separate branches, branched off devel. Once a feature branch is proven relatively stable, we will integrate it into devel. Once devel proves stable and ready for release, we will merge it into master. For more information on this workflow, see this [page](http://nvie.com/posts/a-successful-git-branching-model).
+* All development currently happens in master, so please base your development there. Once we release 0.5.0, we will create a separate devel branch and work there. Then on, HEAD will be considred the latest stable.  New features must be written in separate branches, branched off devel. Once a feature branch is proven relatively stable, we will integrate it into devel. Once devel proves stable and ready for release, we will merge it into master. For more information on this workflow, see this [page](http://nvie.com/posts/a-successful-git-branching-model).
 
 * Good Git guide: Pro Git (http://git-scm.com/book)
 
