@@ -89,7 +89,7 @@ After compilation is finished, install the built library with:
 
 ### Documentation (FIXME: Format and edit this)
 
-* We use Doxygen. First configure the build with -DENABLE_DOCS=yes. Run `make docs` afterwards to generate the documentation.
+* We use Doxygen. First configure the build with -DENABLE_DOCS=yes. Run `make docs` afterwards to generate the documentation. The files will be in docs/.
 
 * Please follow the general style described in the official [Javadoc style guide](http://tinyurl.com/2vrongv)
 
