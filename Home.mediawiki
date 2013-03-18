@@ -27,7 +27,7 @@ Last but not least, we have a new website design [[here|http://libvisual.org/lib
  Libvisual 0.1.3 	2004-05-27 
 
 
-=General==
+=General=
 * [[General information]]
 * [[Current team]]
 
