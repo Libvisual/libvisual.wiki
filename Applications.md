@@ -9,6 +9,7 @@ Apps
 * BMPx
 * Audacious
 * LiVES Video Editing System
+* PsyMP3
 
 Libraries
 * GStreamer
