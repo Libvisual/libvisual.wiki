@@ -30,6 +30,7 @@ Last but not least, we have a new website design [[here|http://libvisual.org/lib
 =General=
 * [[General information]]
 * [[Current team]]
+* [[Faq]]
 
 
 =Users=
