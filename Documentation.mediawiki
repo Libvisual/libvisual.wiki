@@ -1,5 +1,5 @@
-
 * [[General information]] about libvisual
+* [http://libvisual.org/docs/ API documentation]
 * [[Hacking guide]]
 * [[FAQ]]
 
