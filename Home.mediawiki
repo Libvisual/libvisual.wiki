@@ -17,7 +17,7 @@ If you're a coder, please take a moment to read our [[Hacking Guide]]. If you're
 Last but not least, we have a new website design [[here|http://libvisual.org/libvisual]]! Let us know what you think of the look.
 
 =Release History=
- Libvisual 0.5.0 	due by mid 2013
+ Libvisual 0.5.0 	due by mid 2014
  Libvisual 0.4.0 	2006-03-20
  Libvisual 0.2.0 	2005-02-08
  Libvisual 0.1.7 	2004-10-14
