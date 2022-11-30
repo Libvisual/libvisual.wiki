@@ -14,5 +14,5 @@ Apps
 * MythTV — https://github.com/MythTV/mythtv/commit/e1dea7194a5b6ce3a4ddb18aec8a4f62dbcf6edd
 
 Libraries
-* GStreamer
+* GStreamer — https://gstreamer.freedesktop.org/documentation/libvisual/index.html?gi-language=c
 * projectM — https://github.com/projectM-visualizer/frontend-libvisual-plug-in
