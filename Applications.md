@@ -11,6 +11,7 @@ Apps
 * Audacious
 * LiVES Video Editing System — https://github.com/salsaman/LiVES
 * PsyMP3 — https://github.com/segin/psymp3
+* MythTV — https://github.com/MythTV/mythtv/commit/e1dea7194a5b6ce3a4ddb18aec8a4f62dbcf6edd
 
 Libraries
 * GStreamer
