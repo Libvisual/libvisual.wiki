@@ -1,9 +1,10 @@
 # The Libvisual Hacking Guide for Developers
 
+*Note: This is for development on master (0.5.0). 0.4.x uses GNU Autotools.*
+
 ## General information
 
 Website: http://libvisual.org
-IRC channel: [#libvisual on FreeNode](irc://irc.freenode.net/#libvisual) [(Webchat)](http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13)
 
 ## Downloading LV
 
@@ -18,13 +19,11 @@ To obtain the latest development snapshot:
 
 ### Requirements
 
-LV is written in a mix of C99 and C++11, and as such, requires an up-to-date C/C++ compiler to build. Compilers tested and known to work are GCC 4.6 and Clang 3.1.
-
-_There is a known problem using Clang 3.1 with libstdc++ 4.6/4.7. It is easily fixed with the one-line patch to libstdc++ found [here](http://clang.llvm.org/libstdc++4.7-clang11.patch)._
+LV is written in a mix of C11 and C++20, and as such, requires an up-to-date C/C++ compiler to build. Compilers tested and known to work are GCC 11+ and Clang 14+.
 
 ### Configuration
 
-Building Libvisual requires CMake 2.8 (http://www.cmake.org) or above. The command to configure the build is:
+Building Libvisual requires [CMake](http://www.cmake.org) 3.20 or above. The command to configure the build is:
 
     cmake .
 
@@ -40,20 +39,25 @@ Build options are configured with the -D argument e.g.:
 
 Below is a list of common options for developers. For a full list, run: cmake -L <ARGUMENTS>
 
-* CMAKE_INSTALL_PREFIX - Root installation directory. Defaults to /usr/local on Linux.
-* CMAKE_BUILD_TYPE - Build profile. Options: Release, Debug
-* ENABLE_DOCS - Enable documentation. Options: yes, no
-* ENABLE_PROFILING - Build with profiling information (for gprof)
+* `CMAKE_INSTALL_PREFIX` - Root installation directory. Defaults to /usr/local on Linux.
+* `CMAKE_BUILD_TYPE` - Build profile. Options: Release, Debug
+* `CMAKE_C_COMPILER` - C compiler path
+* `CMAKE_CXX_COMPILER` - C++ compiler path
+* `ENABLE_DOCS` - Enable documentation. Options: yes, no.
+* `ENABLE_FATAL_WARNINGS` - Turn all compiler warnings to errors. Options: yes, no.
+* `ENABLE_PROFILING` - Build with profiling information (for gprof). Options: yes, no.
+* `ENABLE_DOCS` - Generate API documentation using Doxygen. Options: yes, no.
+* `ENABLE_TESTS` - Build and run unit tests. Options: yes, no.
 
-#### Compiler Selection
+#### Example: Build and Compiler Selection
 
 Use the enviroment variables CC and CXX to set the C and C++ compiler of your choice. Here is an example for Clang:
 
-    CC=clang CXX=clang++ cmake <...>
+    cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ <...>
 
 #### Forcing Reconfiguration
 
-CMake stores its build configuration in a cache (CMakeCache.txt) to avoid re-running expensive tests on each build. To force a complete reconfiguration, you can delete the cache file:
+CMake stores its build configuration in a cache (CMakeCache.txt) to avoid re-running expensive tests on each build run. To force a complete reconfiguration, you can delete the cache file:
 
     rm -f CMakeCache.txt
 
@@ -66,6 +70,10 @@ Once configuration is complete, run Make to begin the compiling:
 To see every command run during a build, including compiler flags:
 
     make VERBOSE=1
+
+To use all of your CPU threads, specify the thread count using `-j`:
+
+    make -j$(nproc)
 
 ### Installing
 
