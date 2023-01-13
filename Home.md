@@ -1,4 +1,9 @@
-# Current News
+# Latest Developments
+
+### 14 Jan 2023
+_Posted by Chong Kai Xiong (descender)_
+
+Development has resumed after another long absence! Necromancer Sebastian resurrected the project and is leading the effort to get a _third_ 0.4.x release out the door with some goodies from 0.5.0. On the bleeding edge, Kai Xiong continues the API rework for 0.5.0. Work is also being put into fixing long standing bugs and bringing the code up-to-date with contemporary versions of tool chains and libraries used by LV.
 
 ### 17 Jan 2013
 _Posted by Chong Kai Xiong (descender)_
