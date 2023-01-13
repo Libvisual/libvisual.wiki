@@ -22,4 +22,4 @@ Scott would go on to put LV on his Android phone in early 2011 and refuel intere
 
 =Dedication=
 
-Our dear friend, musician and hacker Scott Sibley [[passed away]] on 2 December 2011, age 38. Scott singlehandedly resurrected the project with his adaptation of LV to Android and was instrumental in kickstarting modern LV. The next major release, 0.6.0 "Great Scott!" is named in his memory. He will be greatly missed.
+Our dear friend, musician and hacker Scott Sibley passed away on 2 December 2011, age 38. Scott single-handedly resurrected the project with his adaptation of LV to Android and was instrumental in kick-starting modern LV. The next major release, 0.6.0 "Great Scott!" is named in his memory. He is greatly missed.
