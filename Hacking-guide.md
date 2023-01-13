@@ -109,17 +109,7 @@ After compilation is finished, install the built library with:
 
 * Good Git guide: Pro Git (http://git-scm.com/book)
 
-### Communication (FIXME: Format and edit this)
-
-* IRC! [#libvisual on FreeNode](irc://irc.freenode.net/#libvisual) [(Webchat)](http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13)
-
-* Come and park in the channel, we're a fun bunch!
-
-* But please observe basic etiquette and mutual respect.
-
 ### Bug Reporting (FIXME: Format and edit this)
-
-* Use IRC for quick communication. We are at [#libvisual on FreeNode](irc://irc.freenode.net/#libvisual) [(Webchat)](http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13).
 
 * Track bugs in the GitHub [issue queue](https://github.com/Libvisual/libvisual/issues).
 
