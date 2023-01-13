@@ -1,12 +1,12 @@
-=Current News=
+# Current News
 
-17 Jan 2013
-- Posted by Chong Kai Xiong (descender)
+### 17 Jan 2013
+_Posted by Chong Kai Xiong (descender)_
 
 After some discussion, we've decided to merge cxx into master! Despite that the complete C++ conversion of LV core is still some way off, the code is far more stable and robust. It is ready for general use. Please don't mind the somewhat ad hoc mixture of C/C++ code in LV. As core is entirely compiled in C++, you can write C++ without any worries. Do be careful, however, when hacking headers as they serve both C and C++ user code.
 
-5 Jan 2013
-- Posted by Chong Kai Xiong (descender)
+### 5 Jan 2013
+_Posted by Chong Kai Xiong (descender)_
 
 Libvisual (LV) development is ongoing. Although the new API is in a state of flux, it is much more stable than master. Use it instead of master. We've also recently added the new commandline tool lv-tool to run visualisations. Run lv-tool --help for help on how to run it.
 
@@ -16,30 +16,35 @@ If you're a coder, please take a moment to read our [[Hacking Guide]]. If you're
 
 Last but not least, we have a new website design [[here|http://libvisual.org/libvisual]]! Let us know what you think of the look.
 
-=Release History=
- Libvisual 0.5.0 	due by mid 2014
- Libvisual 0.4.0 	2006-03-20
- Libvisual 0.2.0 	2005-02-08
- Libvisual 0.1.7 	2004-10-14
- Libvisual 0.1.6 	2004-09-08
- Libvisual 0.1.5 	2004-06-28
- Libvisual 0.1.4 	2004-06-16
- Libvisual 0.1.3 	2004-05-27 
+# Release History
+
+| Release       | Date       |
+|:--------------|:-----------|
+| 0.5.0 	| TBD        |
+| 0.4.2         | TBD        |
+| 0.4.1         | 2022-12-06 |
+| 0.4.0 	| 2006-03-20 |
+| 0.2.0 	| 2005-02-08 |
+| 0.1.7 	| 2004-10-14 |
+| 0.1.6 	| 2004-09-08 |
+| 0.1.5 	| 2004-06-28 |
+| 0.1.4 	| 2004-06-16 |
+| 0.1.3 	| 2004-05-27 |
 
 
-=General=
+# General
 * [[General information]]
 * [[Current team]]
 * [[Faq]]
 
 
-=Users=
+# Users
 * [[End users]]
 * [[Applications]]
 * [[Plugins]]
 
 
-=Development=
+# Development
 * [[Roadmap]]
 * [[Hacking Guide]]
 * [[Contributing]]
