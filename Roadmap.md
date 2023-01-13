@@ -1,4 +1,4 @@
-##Current (0.5.0)
+## Current (0.5.0)
 * Ongoing: Streamline API and implementation for (conceptual) simplicity and robustness
 * Nearly complete: New parameter system for adjusting plugin options during runtime
 * Nearly complete: New commandline tool (lv-tool) to query, run and test visualizations
@@ -8,7 +8,7 @@
 * TODO: Complete basic examples of using LV (both C and C++)
 * Ongoing: New website
 
-##Future
+## Future
 * Beat detection system
 * Multi-channel (> 2 channel) audio input
 * Comprehensive profiling system
@@ -25,11 +25,11 @@
 * Android app
 * Libvisual plugins for all major media frameworks
 
-##Old Roadmap
+## Old Roadmap
 
 _Copied and pasted for reference from the old roadmap drawn up by synap_
 
-###0.5.0
+### 0.5.0
 
     System              Summary         Detail  Author
 
@@ -42,7 +42,7 @@ _Copied and pasted for reference from the old roadmap drawn up by synap_
     VisParam 	implement 	Callbacks for parameter checking 	starlon
     plugins/actor/lv_analyzer 	implement 	Implement parameters (bars/scale/color...) 	rigid
 
-###0.6.0
+### 0.6.0
 
 The goal of the 0.6.0 release is to give application developers a easier to support framework. Part of the strategy is to make displaying plugins easy and also give application developers a good API to access plugin configuration.
 
@@ -68,7 +68,7 @@ Features / TODO
     libvisual-widgets 	implement / refactor 	gtk1 VisUI driver.
     libvisual-widgets 	implement / refactor 	gtk2 VisUI driver. 
 
-###0.8.0
+### 0.8.0
 
     All 	Review 	Do a big overall code review 	Everyone
     All 	Review 	Do a big overall API review 	Everyone
