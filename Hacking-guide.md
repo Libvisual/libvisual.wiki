@@ -40,14 +40,14 @@ Build options are configured with the -D argument e.g.:
 Below is a list of common options for developers. For a full list, run: cmake -L <ARGUMENTS>
 
 * `CMAKE_INSTALL_PREFIX` - Root installation directory. Defaults to /usr/local on Linux.
-* `CMAKE_BUILD_TYPE` - Build profile. Options: Release, Debug
+* `CMAKE_BUILD_TYPE` - Build profile. Options: `Release`, `Debug` (case-sensitive)
 * `CMAKE_C_COMPILER` - C compiler path
 * `CMAKE_CXX_COMPILER` - C++ compiler path
-* `ENABLE_DOCS` - Enable documentation. Options: yes, no.
-* `ENABLE_FATAL_WARNINGS` - Turn all compiler warnings to errors. Options: yes, no.
-* `ENABLE_PROFILING` - Build with profiling information (for gprof). Options: yes, no.
-* `ENABLE_DOCS` - Generate API documentation using Doxygen. Options: yes, no.
-* `ENABLE_TESTS` - Build and run unit tests. Options: yes, no.
+* `ENABLE_DOCS` - Enable documentation. Options: `yes`, `no`.
+* `ENABLE_FATAL_WARNINGS` - Turn all compiler warnings to errors. Options: `yes`, `no`.
+* `ENABLE_PROFILING` - Build with profiling information (for `gprof`). Options: `yes`, `no`.
+* `ENABLE_DOCS` - Generate API documentation using Doxygen. Options: `yes`, `no`.
+* `ENABLE_TESTS` - Build and run unit tests. Options: `yes`, `no`.
 
 #### Example: Build and Compiler Selection
 
