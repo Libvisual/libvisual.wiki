@@ -1,5 +1,3 @@
-# The Libvisual Hacking Guide for Developers
-
 *Note: This is for development on master (0.5.0). 0.4.x uses GNU Autotools.*
 
 ## General information
