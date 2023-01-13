@@ -1,4 +1,4 @@
-## Current (0.5.0)
+## Upcoming (0.5.0)
 * Ongoing: Streamline API and implementation for (conceptual) simplicity and robustness
 * Ongoing: Porting code to use updated libraries.
 * Nearly complete: New parameter system for adjusting plugin options during runtime
