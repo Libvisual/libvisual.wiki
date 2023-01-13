@@ -8,18 +8,18 @@ Development has resumed after another long absence! Necromancer Sebastian resurr
 ### 17 Jan 2013
 _Posted by Chong Kai Xiong (descender)_
 
-After some discussion, we've decided to merge cxx into master! Despite that the complete C++ conversion of LV core is still some way off, the code is far more stable and robust. It is ready for general use. Please don't mind the somewhat ad hoc mixture of C/C++ code in LV. As core is entirely compiled in C++, you can write C++ without any worries. Do be careful, however, when hacking headers as they serve both C and C++ user code.
+After some discussion, we've decided to merge `cxx` into `master`! Despite that the complete C++ conversion of LV core is still some way off, the code is far more stable and robust. It is ready for general use. Please don't mind the somewhat ad hoc mixture of C/C++ code in LV. As Core is entirely compiled in C++, you can write C++ without any worries. Do be careful, however, when hacking headers as they serve both C and C++ user code.
 
 ### 5 Jan 2013
 _Posted by Chong Kai Xiong (descender)_
 
-Libvisual (LV) development is ongoing. Although the new API is in a state of flux, it is much more stable than master. Use it instead of master. We've also recently added the new commandline tool lv-tool to run visualisations. Run lv-tool --help for help on how to run it.
+Libvisual (LV) development is ongoing. Although the new API is in a state of flux, it is much more stable than master. Use it instead of master. We've also recently added the new commandline tool `lv-tool` to run visualisations. Run `lv-tool --help` for help on how to run it.
 
-As always, we're constantly in need of user contributions. Regardless of your interest in LV, let us know if you're using LV. We all need love and attention sometimes :) We can be reached directly at [irc://irc.freenode.net/#libvisual #libvisual on FreeNode] [http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13 (Webchat)] and on our [http://github.com/Libvisual/libvisual/issues issue tracker].
+As always, we're constantly in need of user contributions. Regardless of your interest in LV, let us know if you're using LV. We all need love and attention sometimes :) We can be reached directly at [#libvisual on FreeNode](irc://irc.freenode.net/#libvisual) ([Web Chat](http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13)) and on our [http://github.com/Libvisual/libvisual/issues issue tracker].
 
-If you're a coder, please take a moment to read our [[Hacking Guide]]. If you're looking to use LV in your application, don't be afraid of the API changes and use cxx. We aim to provide as much support as we can to keep your code working.
+If you're a coder, please take a moment to read our [[Hacking Guide]]. If you're looking to use LV in your application, don't be afraid of the API changes and use `cxx`. We aim to provide as much support as we can to keep your code working.
 
-Last but not least, we have a new website design [[here|http://libvisual.org/libvisual]]! Let us know what you think of the look.
+Last but not least, we have a new website design [here](http://libvisual.org/)! Let us know what you think of the look.
 
 # Release History
 
