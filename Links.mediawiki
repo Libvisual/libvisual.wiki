@@ -1,3 +1,0 @@
-= Misc =
-* [http://www.dspguide.com/pdfbook.htm The Scientist and Engineer's Guide to Digital Signal Processing] by Steven W. Smith, Ph.D.
-* [https://github.com/dr-ni/lemuria-2.1.1.git] very cool plugin
