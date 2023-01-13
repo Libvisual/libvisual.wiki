@@ -49,9 +49,7 @@ Below is a list of common options for developers. For a full list, run: cmake -L
 * `ENABLE_DOCS` - Generate API documentation using Doxygen. Options: `yes`, `no`.
 * `ENABLE_TESTS` - Build and run unit tests. Options: `yes`, `no`.
 
-#### Example: Build and Compiler Selection
-
-Use the enviroment variables CC and CXX to set the C and C++ compiler of your choice. Here is an example for Clang:
+#### Example: Clang debug builds
 
     cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_C_COMPILER=clang -DCMAKE_CXX_COMPILER=clang++ <...>
 
