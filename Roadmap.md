@@ -1,12 +1,18 @@
 ## Current (0.5.0)
 * Ongoing: Streamline API and implementation for (conceptual) simplicity and robustness
+* Ongoing: Porting code to use updated libraries.
 * Nearly complete: New parameter system for adjusting plugin options during runtime
 * Nearly complete: New commandline tool (lv-tool) to query, run and test visualizations
-* TODO: Revamp plugin interface to more naturally supporting OOP
+* TODO: Revamp plugin interface to more naturally support OOP
 * TODO: Improve event handling for plugins
 * TODO: Re-implement LV::Bin (VisBin) as LV::Sequence (VisSequence)
 * TODO: Complete basic examples of using LV (both C and C++)
 * Ongoing: New website
+
+## Maintenance (0.4.x)
+* Ongoing: Backporting of lv-tool.
+* Ongoing: Stability and memory leak fixes.
+* Ongoing: Porting code to use updated libraries.
 
 ## Future
 * Beat detection system
