@@ -28,8 +28,10 @@
 * GUI for lv-tool
 * GUI for visually graphing and configuring pipelines
 * Port more plugins (ProjectM, Milkdrop, AVS, etc.)
+* Shadertoy like plugin for enabling GLSL scripted visualizations
+* WebAssembly build for in-browser visualizations
 * Android and iOS apps
-* Libvisual plugins for all major media frameworks
+* Libvisual plugins for all major media apps and frameworks.
 
 ## Old Roadmap
 
