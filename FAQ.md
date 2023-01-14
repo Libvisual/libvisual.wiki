@@ -1,4 +1,4 @@
-# Q: How to get sound into libvisual?
+# How to get sound into libvisual?
 
 ## Pulseaudio input plugin
 
