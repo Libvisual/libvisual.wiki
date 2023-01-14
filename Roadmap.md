@@ -28,24 +28,24 @@
 * GUI for lv-tool
 * GUI for visually graphing and configuring pipelines
 * Port more plugins (ProjectM, Milkdrop, AVS, etc.)
-* Android app
+* Android and iOS apps
 * Libvisual plugins for all major media frameworks
 
 ## Old Roadmap
 
-_Copied and pasted for reference from the old roadmap drawn up by synap_
+_Copied and pasted for reference from the old roadmap drawn up by Dennis (synap)_
 
 ### 0.5.0
 
 |System    | Summary             |Detail |Author|
 |:---------|:--------------------|:------|:-----|
-|VisParamCollection| 	implement| 	A new parameter-type that holds a list of possible-options. (Like menu-entries in a drop-down menu)| 	starlon|
-|VisBeat 	   | implement   |       Beat-detection API | 	starlon |
-|VisParam 	   | refactoring |     Parameter boundaries are currently stored within VisUI, this should be placed within VisParam. Introduce new list-type. | starlon |
-|VisAudio 	   | fix        |Fix crashes that occur with some alsa-drivers.|rigid|
-|plugins/input/alsa| implement   | 	Implement parameters for better tuning of alsa-options| 	rigid|
-|plugins/input/alsa| fix 	 | Change "ALSA Buffer Overrun" Message from "critical" to "warning" | rigid|
-|VisParam          | implement 	 | Callbacks for parameter checking |starlon|
+|VisParamCollection| implement   | A new parameter-type that holds a list of possible-options. (Like menu-entries in a drop-down menu)| 	starlon|
+|VisBeat           | implement   | Beat-detection API | 	starlon |
+|VisParam          | refactoring | Parameter boundaries are currently stored within VisUI, this should be placed within VisParam. Introduce new list-type. | starlon |
+|VisAudio          | fix         | Fix crashes that occur with some alsa-drivers.|rigid|
+|plugins/input/alsa| implement   | Implement parameters for better tuning of alsa-options| 	rigid|
+|plugins/input/alsa| fix         | Change "ALSA Buffer Overrun" Message from "critical" to "warning" | rigid|
+|VisParam          | implement   | Callbacks for parameter checking |starlon|
 |plugins/actor/lv_analyzer|implement|Implement parameters (bars/scale/color...)|rigid|
 
 ### 0.6.0
@@ -64,8 +64,8 @@ Features / TODO
 |VisVideo and libvisual-display|update by rectangle| Add support for rectangle updates in VisVideo and the underlaying display layer.|
 |VisVideo and libvisual-display|pBuffer support    | Add pBuffer support to libvisual and it's displaying stack so plugins like projectM can use it.||
 |VisVideo and libvisual-display|GL support         | Research what is missing from our GL support stack.||
-|VisSongInfo       |final touches|Finish up the VisSongInfo framework and allow clients like amaroK to display cover art overlayed in visualisations.||
-|VisParam and VisUI|refactoring  |Parameter boundaries are currently stored within VisUI, this should be placed within VisParam. Also both systems need some serious love to fight bitrot.||
+|VisSongInfo |final touches|Finish up the VisSongInfo framework and allow clients like amaroK to display cover art overlayed in visualisations.||
+|VisParam and VisUI|refactoring|Parameter boundaries are currently stored within VisUI, this should be placed within VisParam. Also both systems need some serious love to fight bitrot.||
 |libvisual-display | implement / refactor | Create the library and setup the environment.||
 |libvisual-display | implement / refactor | X11 driver.            ||
 |libvisual-display | implement / refactor | X11 fullscreen driver. ||
