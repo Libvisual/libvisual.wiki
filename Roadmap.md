@@ -54,7 +54,7 @@ The goal of the 0.6.0 release is to give application developers a easier to supp
 
 Features / TODO
 
-|System      | Summary   | Detail | Author |
+| System     | Summary   | Detail | Author |
 |:-----------|:----------|:-------|:-------|
 |VisPipeline | Implement | Design and implement a system for maintaining pipelines of visualisation plugins, transformation and morphing.|
 |VisBin      | rewrite   | Reimplement VisBin from scratch and make use of VisPipeline for all it's pipeline management.|
@@ -76,11 +76,13 @@ Features / TODO
 
 ### 0.8.0
 
-    All 	Review 	Do a big overall code review 	Everyone
-    All 	Review 	Do a big overall API review 	Everyone
-    VisScript 	New module 	New module for super fast evaluation of mathematical expressions 	 Sepp Wijnands and Dennis Smit
-    VisMem 	Buffer pools and Object pools to improve the memory model 	Dennis Smit
-    All 	Optimalization 	Find more hot spots for SIMD optimization, do this as generic as possible 	   Dennis Smit
-    VisFourier 	Enhancements 	SIMD optimalization 	Dennis Smit
-    VisFourier 	Enhancements 	2D FFT 	Chong Kai Xiong
-    All 	Refactoring 	Make a generic macro system that can compile our assembly both with gcc and intel syntax style inline assembly compilers. Also we've observed many blocks of instructions that are everywhere the same, we could create a small meta language of macros to make this nicer 
+| System     | Summary        | Detail                       | Author   |
+|:-----------|:---------------|:-----------------------------|:---------|
+| All        | Review         | Do a big overall code review | Everyone |
+| All        | Review         | Do a big overall API review  | Everyone |
+| VisScript  | New module     | New module for super fast evaluation of mathematical expressions | Sepp Wijnands and Dennis Smit |
+| VisMem     |                | Buffer pools and Object pools to improve the memory model | Dennis Smit |
+| All 	     | Optimalization | Find more hot spots for SIMD optimization, do this as generic as possible | Dennis Smit |
+| VisFourier | Enhancements   | SIMD optimization | Dennis Smit|
+| VisFourier | Enhancements   | 2D FFT | Chong Kai Xiong |
+| All 	     | Refactoring    | Make a generic macro system that can compile our assembly both with gcc and intel syntax style inline assembly compilers. Also we've observed many blocks of instructions that are everywhere the same, we could create a small meta language of macros to make this nicer||
