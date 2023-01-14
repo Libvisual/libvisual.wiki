@@ -37,16 +37,16 @@ _Copied and pasted for reference from the old roadmap drawn up by synap_
 
 ### 0.5.0
 
-    System              Summary         Detail  Author
-
-    VisParamCollection 	implement 	A new parameter-type that holds a list of possible-options. (Like menu-entries in a drop-down menu) 	starlon
-    VisBeat 	        implement       Beat-detection API 	starlon
-    VisParam 	        refactoring     Parameter boundaries are currently stored within VisUI, this should be placed within VisParam. Introduce new list-type. 	starlon
-    VisAudio 	fix 	Fix crashes that occur with some alsa-drivers. 	rigid
-    plugins/input/alsa 	implement 	Implement parameters for better tuning of alsa-options 	rigid
-    plugins/input/alsa 	fix 	Change "ALSA Buffer Overrun" Message from "critical" to "warning" 	  rigid
-    VisParam 	implement 	Callbacks for parameter checking 	starlon
-    plugins/actor/lv_analyzer 	implement 	Implement parameters (bars/scale/color...) 	rigid
+|System    | Summary             |Detail |Author|
+|:---------|:--------------------|:------|:-----|
+|VisParamCollection| 	implement| 	A new parameter-type that holds a list of possible-options. (Like menu-entries in a drop-down menu)| 	starlon|
+|VisBeat 	   | implement   |       Beat-detection API | 	starlon |
+|VisParam 	   | refactoring |     Parameter boundaries are currently stored within VisUI, this should be placed within VisParam. Introduce new list-type. | starlon |
+|VisAudio 	   | fix        |Fix crashes that occur with some alsa-drivers.|rigid|
+|plugins/input/alsa| implement   | 	Implement parameters for better tuning of alsa-options| 	rigid|
+|plugins/input/alsa| fix 	 | Change "ALSA Buffer Overrun" Message from "critical" to "warning" | rigid|
+|VisParam          | implement 	 | Callbacks for parameter checking |starlon|
+|plugins/actor/lv_analyzer|implement|Implement parameters (bars/scale/color...)|rigid|
 
 ### 0.6.0
 
