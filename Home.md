@@ -35,23 +35,3 @@ Last but not least, we have a new website design [here](http://libvisual.org/)! 
 | 0.1.5 	| 2004-06-28     |
 | 0.1.4 	| 2004-06-16     |
 | 0.1.3 	| 2004-05-27     |
-
-
-# General
-* [[General information]]
-* [[Current team]]
-* [[Faq]]
-
-
-# Users
-* [[End users]]
-* [[Applications]]
-* [[Plugins]]
-
-
-# Development
-* [[Roadmap]]
-* [[Hacking Guide]]
-* [[Contributing]]
-* [[Issues|https://github.com/Libvisual/libvisual/issues]]
-* [[Documentation]]
