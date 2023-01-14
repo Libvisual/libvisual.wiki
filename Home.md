@@ -15,7 +15,7 @@ _Posted by Chong Kai Xiong (descender)_
 
 Libvisual (LV) development is ongoing. Although the new API is in a state of flux, it is much more stable than master. Use it instead of master. We've also recently added the new commandline tool `lv-tool` to run visualisations. Run `lv-tool --help` for help on how to run it.
 
-As always, we're constantly in need of user contributions. Regardless of your interest in LV, let us know if you're using LV. We all need love and attention sometimes :) We can be reached directly at [#libvisual on FreeNode](irc://irc.freenode.net/#libvisual) ([Web Chat](http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13)) and on our [http://github.com/Libvisual/libvisual/issues issue tracker].
+As always, we're constantly in need of user contributions. Regardless of your interest in LV, let us know if you're using LV. We all need love and attention sometimes :) We can be reached directly at [#libvisual on FreeNode](irc://irc.freenode.net/#libvisual) ([Web Chat](http://webchat.freenode.net/?channels=libvisual&uio=MT1mYWxzZSY5PXRydWU13)) and on our [issue tracker](http://github.com/Libvisual/libvisual/issues).
 
 If you're a coder, please take a moment to read our [[Hacking Guide]]. If you're looking to use LV in your application, don't be afraid of the API changes and use `cxx`. We aim to provide as much support as we can to keep your code working.
 
