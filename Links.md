@@ -5,5 +5,5 @@ Signal Processing
 - [The Scientist and Engineer's Guide to Digital Signal Processing](http://www.dspguide.com/pdfbook.htm) by Steven W. Smith, Ph.D.
 
 CMake
-- [Deep CMake for Library Authors - Craig Scott, CppCon 2019 (lecture)](https://www.youtube.com/watch?v=m0DwB4OvDXk)
-- [Effective CMake - Daniel Pfeifer, C++Now 2017 (lecture)](https://www.youtube.com/watch?v=m0DwB4OvDXk)
+- [Deep CMake for Library Authors](https://www.youtube.com/watch?v=m0DwB4OvDXk) - Craig Scott, CppCon 2019 lecture
+- [Effective CMake](https://www.youtube.com/watch?v=m0DwB4OvDXk) - Daniel Pfeifer, C++Now 2017 lecture
