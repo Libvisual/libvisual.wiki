@@ -117,7 +117,7 @@ After compilation is finished, install the built library with:
   - Scope based resource management, or more commonly known as RAII in C++ literature (Resource Acquisition Is Initialization).
   - Standard library containers: `std::array` (stack allocated array), `std::vector` (dynamic, heap allocated array), `std::unordered_map` (unsorted associative container e.g. hash table) and `std::map` (sorted associative container).
   - Range-based for loops for iterating through container elements.
-  - Smart pointers i.e. `std::unique_ptr<>` and `std::shared_ptr<>`. Note that LV uses a version of std::shared_ptr<> called `IntrusivePtr<>` (based on `boost::intrusive_ptr<>)` that works on objects with an embedded reference count for performance reasons.
+  - Smart pointers i.e. `std::unique_ptr` and `std::shared_ptr`. Note that LV uses a version of `std::shared_ptr` called `IntrusivePtr` (based on `boost::intrusive_ptr`) that works on objects with an embedded reference count for performance reasons.
   - Lambdas and their various variable capture modes i.e. by reference, by value.
   - `auto` declarations
   - Pimpl idiom for hiding private class details
