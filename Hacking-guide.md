@@ -110,3 +110,18 @@ After compilation is finished, install the built library with:
 * Track bugs in the GitHub [issue queue](https://github.com/Libvisual/libvisual/issues).
 
 * Please include a basic description of the issue, and how to reproduce it. The issue queue is also used to file enhancement requests and general development goals. For these, include a description and some rationale.
+
+## Coding in C++
+* We have largely replaced C with C++ in LV Core.
+* If you're relatively new to modern C++, please familiarise yourself with:
+  - Scope based resource management, or more commonly known as RAII in C++ literature (Resource Acquisition Is Initialization).
+  - Standard library containers: `std::array` (stack allocated array), `std::vector` (dynamic, heap allocated array), `std::unordered_map` (unsorted associative container e.g. hash table) and `std::map` (sorted associative container).
+  - Range-based for loops for iterating through container elements.
+  - Smart pointers i.e. `std::unique_ptr<>` and `std::shared_ptr<>`. Note that LV uses a version of std::shared_ptr<> called `IntrusivePtr<>` (based on `boost::intrusive_ptr<>)` that works on objects with an embedded reference count for performance reasons.
+  - Lambdas and their various variable capture modes i.e. by reference, by value.
+  - `auto` declarations
+  - Pimpl idiom for hiding private class details
+* If you're a bit more advanced:
+  - Object moving (as opposed to copying)
+  - Compile-time evaluations via `constexpr` and `consteval`
+  - Generic programming with templates: type traits, CRTP, SFINAE.
