@@ -79,7 +79,7 @@ After compilation is finished, install the built library with:
 
 ## Hacking LV
 
-### Coding style (FIXME: Format and edit this)
+### Code formatting style (FIXME: Format and edit this)
 
 * LV Core follows a single style. No tabs, or trailing whitespaces
 
