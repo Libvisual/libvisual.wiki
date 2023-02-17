@@ -127,7 +127,7 @@ After compilation is finished, install the built library with:
   - `auto` declarations
   - Pimpl idiom for hiding private class details
 * If you're a bit more advanced:
-  - Lvalue references and object moving (as opposed to copying)
+  - Rvalue references and object moving (as opposed to copying)
   - Compile-time evaluations via `constexpr` and `consteval`
   - Generic programming with templates: type traits, CRTP, concepts (template argument constraints).
 * Recommended Readings
