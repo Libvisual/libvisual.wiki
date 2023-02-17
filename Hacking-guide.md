@@ -135,3 +135,5 @@ After compilation is finished, install the built library with:
   - [Effective Modern C++](https://www.oreilly.com/library/view/effective-modern-c/9781491908419/) by Scott Meyers
   - [Modern C++ Cheatsheet](https://github.com/AnthonyCalandra/modern-cpp-features#immediate-functions)
   - [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+* Recommended Viewing
+  - [Moving Faster: Everyday Efficiency in Modern C++](https://www.youtube.com/watch?v=LFv7XwgsdLY)
